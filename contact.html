@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Services | Twin Cities Animal Rescue</title>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<nav class="navbar" aria-label="Main">
+  <a href="index.html" class="logo">
+    <img src="rescue-logo_c.png" width="60" height="60"
+         alt="Twin Cities Animal Rescue logo featuring an illustrated cat">
+  </a>
+
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="hamburger" aria-label="Menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </label>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="services.html">Services</a></li>
+  </ul>
+</nav>
+
+<header class="site-header">
+  <h1>Services</h1>
+  <p>Volunteer, adopt, foster, or just stop by.</p>
+</header>
+
+<main id="main">
+
+  <div class="section">
+    <h2>Volunteer, Adoption or Foster Interest Form</h2>
+
+    <form action="/volunteer" method="post">
+
+      <fieldset>
+        <legend>Contact Information</legend>
+        <label for="first-name">First Name:</label>
+        <input type="text" id="first-name" name="first_name" required autocomplete="given-name">
+
+        <label for="last-name">Last Name:</label>
+        <input type="text" id="last-name" name="last_name" required autocomplete="family-name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel">
+
+        <label for="exp">Experience with animals:</label>
+        <input type="text" id="exp" name="exp">
+      </fieldset>
+
+      <fieldset>
+        <legend>Availability</legend>
+        <label for="days">Preferred Days (select all that apply):</label>
+        <select id="days" name="days" multiple>
+          <option value="mon">Monday</option>
+          <option value="tues">Tuesday</option>
+          <option value="wed">Wednesday</option>
+          <option value="thur">Thursday</option>
+          <option value="fri">Friday</option>
+          <option value="sat">Saturday</option>
+          <option value="sun">Sunday</option>
+        </select>
+
+        <label for="hours">Hours per week:</label>
+        <input type="number" id="hours" name="hours" min="1" max="40">
+      </fieldset>
+
+      <fieldset>
+        <legend>Why do you want to volunteer?</legend>
+        <textarea id="motivation" name="motivation" rows="4"></textarea>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <div class="section">
+    <h2>Our Work in Action</h2>
+    <video src="rescue-message_c.mp4" controls class="responsive-img"
+           poster="rescue-feature-large_c.png">
+      <track kind="captions" src="rescue-message_c.vtt" srclang="en" label="English">
+      Your browser does not support HTML5 video.
+    </video>
+    <details>
+      <summary>Video transcript</summary>
+      <p>A family lovingly petting a young dog</p>
+    </details>
+  </div>
+
+  <div class="section">
+    <h2>Service Area</h2>
+
+    <h3>Primary Coverage Zone</h3>
+    <p>We are proud to serve the greater Twin Cities metropolitan area and surrounding suburbs.</p>
+    <p>Our primary service radius covers:</p>
+    <ul>
+      <li>Minneapolis (All 7 Council Districts)</li>
+      <li>Saint Paul (Rondo, West Side, East Side, North End, South Side, Midway)</li>
+      <li>Minnetonka</li>
+      <li>Bloomington</li>
+      <li>Plymouth</li>
+      <li>Brooklyn Park</li>
+      <li>Eden Prairie</li>
+      <li>St. Louis Park</li>
+    </ul>
+
+    <h3>Extended Service Radius</h3>
+    <p>For our adoption events, transport partnerships, and specialized veterinary referrals, we extend our services to:</p>
+    <ul>
+      <li>Maple Grove</li>
+      <li>Burnsville</li>
+      <li>Eagan</li>
+      <li>Woodbury</li>
+      <li>Coon Rapids</li>
+      <li>Blaine</li>
+      <li>Anoka</li>
+      <li>Shakopee</li>
+    </ul>
+
+    <h3>Rural and Outstate Partnerships</h3>
+    <p>Through our "Country Roads" foster network, we also accept transfers from and place animals in:</p>
+    <ul>
+      <li>Chisago County</li>
+      <li>Isanti County</li>
+      <li>Dakota County (outside city limits)</li>
+      <li>Hennepin County (rural fringes)</li>
+      <li>Ramsey County (rural fringes)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Office Hours</h2>
+    <p>Monday to Friday: 6 am to 8 pm</p>
+    <p>Saturday: 8 am to 8 pm</p>
+    <p>Sunday: 10 am to 2 pm</p>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2025 Twin Cities Animal Rescue</p>
+</footer>
+
+</body>
+</html>   
